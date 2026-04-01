@@ -10,6 +10,14 @@ import { useAuthStore } from "@/store/useAuthStore";
 import { authAPI } from "@/lib/api";
 import "@/styles/login.css";
 
+'use client';
+
+'use client';
+
+'use client';
+
+'use client';
+
 export default function LoginPage() {
   const router = useRouter();
   const { setMobile } = useAuthStore();
@@ -51,7 +59,7 @@ export default function LoginPage() {
             <p>futuristic learning</p>
           </div>
           <Image
-            src="/assets/image/group.png"
+            src="/assets/image/Group 1000007401.png"
             alt="learning"
             width={320}
             height={320}
